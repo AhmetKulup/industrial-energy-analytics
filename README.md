@@ -35,6 +35,11 @@ Calculate:
 Total energy consumption
 Average energy per production unit
 Comparison of before vs. after heater installation
-
-
 Simple estimated savings in %
+
+```bash
+cd python
+pip install pandas
+python3 energy_kpi_analysis.py
+```
+
